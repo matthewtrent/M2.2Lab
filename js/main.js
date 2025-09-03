@@ -7,10 +7,10 @@
  */
 
 /**
- * This function prints the string 'Hello World' to the console
+ * This function opens a window alert stating "Hello World" 
  */
 export function helloWorld() {
-    console.log('Hello World');
+    window.alert('Hello World');
 }
 
 /**
